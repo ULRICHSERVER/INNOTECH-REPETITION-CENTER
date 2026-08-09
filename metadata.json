@@ -1,0 +1,6 @@
+{
+  "name": "INNOTECH REPETITION CENTER",
+  "description": "Private Repetition & Tutoring Management Platform (ITECHS REPCEN)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

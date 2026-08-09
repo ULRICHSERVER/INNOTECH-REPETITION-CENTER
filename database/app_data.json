@@ -1,0 +1,1852 @@
+{
+  "config": {
+    "appName": "INNOTECH REPETITION CENTER",
+    "shortName": "ITECHS REPCEN",
+    "slogan": "Learn Better. Manage Smarter. Grow Together.",
+    "version": "1.0.0",
+    "defaultLanguage": "en",
+    "supportedLanguages": [
+      "en",
+      "fr"
+    ],
+    "currency": "XAF",
+    "currencySymbol": "FCFA",
+    "timezone": "Africa/Douala",
+    "contactEmail": "contact@innotech-repetition.com",
+    "contactPhone": "+237 670 000 111 / +237 690 000 222",
+    "address": "Innotech Building, Tech Quarter, Douala / Yaoundé",
+    "maintenanceMode": false,
+    "pwaEnabled": true,
+    "offlineModeEnabled": true
+  },
+  "requests": [
+    {
+      "id": "REQ-2026-001",
+      "repetitionType": "Physical",
+      "service": "Home Repetition",
+      "category": "Secondary",
+      "type": "Individual",
+      "subjects": [
+        "Mathematics",
+        "Physics-Chemistry"
+      ],
+      "learnerInfo": {
+        "fullName": "Marc Dupont",
+        "academicLevel": "Form 4 / 3ème",
+        "schoolName": "Lycée Bilingual Douala",
+        "medicalNotes": "Asthma (Inhaler in backpack)",
+        "specialNeeds": "None"
+      },
+      "preferredSchedule": {
+        "days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "timeSlot": "16:00 - 18:00",
+        "frequency": "3 sessions/week",
+        "duration": "2 hours/session"
+      },
+      "locationMode": {
+        "mode": "Physical",
+        "address": "Rue des Palmiers, Bonapriso",
+        "quarter": "Bonapriso",
+        "centerBranch": "Douala Akwa Main Branch"
+      },
+      "parentContact": {
+        "fullName": "Jean Dupont",
+        "phone": "+237 670 112 233",
+        "whatsapp": "+237 670 112 233",
+        "email": "j.dupont@example.com",
+        "address": "Rue des Palmiers, Bonapriso, Douala"
+      },
+      "message": "Needs focused preparation for GCE O-Level / BEPC exam in Math quadratic equations.",
+      "status": "Accepted",
+      "createdAt": "2026-08-05T10:30:00Z",
+      "reviewNotes": "Accepted by Pedagogical Director. Matched with Prof. Emmanuel Nsangou."
+    },
+    {
+      "id": "REQ-2026-002",
+      "repetitionType": "Online",
+      "service": "Interactive Digital E-Repetition",
+      "category": "Secondary",
+      "type": "Small Group",
+      "subjects": [
+        "French Language",
+        "Mathematics"
+      ],
+      "learnerInfo": {
+        "fullName": "Sophie Dupont",
+        "academicLevel": "Form 1 / 6ème",
+        "schoolName": "College Libermann",
+        "medicalNotes": "None",
+        "specialNeeds": "None"
+      },
+      "preferredSchedule": {
+        "days": [
+          "Tuesday",
+          "Thursday"
+        ],
+        "timeSlot": "17:00 - 19:00",
+        "frequency": "2 sessions/week",
+        "duration": "2 hours/session"
+      },
+      "locationMode": {
+        "mode": "Online",
+        "centerBranch": "Online Virtual Room 1"
+      },
+      "parentContact": {
+        "fullName": "Jean Dupont",
+        "phone": "+237 670 112 233",
+        "whatsapp": "+237 670 112 233",
+        "email": "j.dupont@example.com"
+      },
+      "message": "Wants to improve French grammar and dictation skills.",
+      "status": "Scheduled",
+      "createdAt": "2026-08-06T14:15:00Z",
+      "reviewNotes": "Assigned to Group P-01 with Mme. Beatrice Mbarga."
+    },
+    {
+      "id": "REQ-2026-003",
+      "repetitionType": "Physical",
+      "service": "Exam Prep Bootcamp",
+      "category": "University",
+      "type": "Individual",
+      "subjects": [
+        "Advanced Calculus",
+        "Physics Mechanics"
+      ],
+      "learnerInfo": {
+        "fullName": "Alain Ndongo",
+        "academicLevel": "Polytech Entrance Candidate",
+        "schoolName": "University of Douala",
+        "medicalNotes": "None"
+      },
+      "preferredSchedule": {
+        "days": [
+          "Saturday",
+          "Sunday"
+        ],
+        "timeSlot": "09:00 - 12:00",
+        "frequency": "2 sessions/week",
+        "duration": "3 hours/session"
+      },
+      "locationMode": {
+        "mode": "Physical",
+        "address": "Bastos, Yaoundé",
+        "centerBranch": "Yaoundé Bastos Regional Branch"
+      },
+      "parentContact": {
+        "fullName": "Paul Ndongo",
+        "phone": "+237 699 887 766",
+        "email": "p.ndongo@example.com"
+      },
+      "message": "Intensive prep for Polytech competitive entrance exams.",
+      "status": "Under Review",
+      "createdAt": "2026-08-07T09:00:00Z"
+    }
+  ],
+  "repetitions": [
+    {
+      "id": "REP-2026-001",
+      "repetitionCode": "REP-2026-001",
+      "center": "Douala Akwa Main Branch",
+      "parent": {
+        "id": 901,
+        "name": "Jean Dupont",
+        "phone": "+237 670 112 233",
+        "email": "j.dupont@example.com"
+      },
+      "learner": {
+        "id": 1,
+        "name": "Marc Dupont",
+        "classLevel": "Form 4 / 3ème"
+      },
+      "service": "Home Repetition",
+      "subjects": [
+        "Mathematics",
+        "Physics-Chemistry"
+      ],
+      "tutor": {
+        "id": 101,
+        "name": "Prof. Emmanuel Nsangou"
+      },
+      "mode": "Physical",
+      "location": "Rue des Palmiers, Bonapriso, Douala",
+      "startDate": "2026-08-01",
+      "endDate": "2026-11-30",
+      "status": "active",
+      "schedule": {
+        "days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "startTime": "16:00",
+        "endTime": "18:00",
+        "frequency": "3 sessions per week",
+        "sessionDuration": "2 Hours",
+        "recurrence": "Weekly"
+      },
+      "finance": {
+        "package": "Standard Secondary STEM",
+        "price": 75000,
+        "discount": 5000,
+        "amountPaid": 70000,
+        "amountDue": 0,
+        "paymentDeadline": "2026-08-05",
+        "paymentStatus": "Paid"
+      },
+      "progress": {
+        "sessionCount": 12,
+        "completedSessions": 8,
+        "cancelledSessions": 0,
+        "attendanceRate": "100%",
+        "notes": "Marc is grasping quadratic factoring quickly.",
+        "observations": "Excellent focus during 2-hour problem-solving drills."
+      }
+    }
+  ],
+  "groups": [
+    {
+      "id": "GRP-01",
+      "groupCode": "P-01",
+      "name": "Primary Excellence Group 1",
+      "category": "Primary",
+      "academicLevel": "Form 1 / 6ème",
+      "service": "Small Group Repetition",
+      "center": "Douala Akwa Main Branch",
+      "room": "Room 101",
+      "capacity": 6,
+      "tutorId": 102,
+      "tutorName": "Mme. Beatrice Mbarga",
+      "timetable": {
+        "days": [
+          "Tuesday",
+          "Thursday"
+        ],
+        "timeSlot": "17:00 - 19:00"
+      },
+      "deliveryMode": "Physical",
+      "learners": [
+        {
+          "learnerCode": "LRN-2026-002",
+          "learnerName": "Sophie Dupont",
+          "classLevel": "Form 1 / 6ème",
+          "parentName": "Jean Dupont",
+          "parentPhone": "+237 670 112 233",
+          "parentId": 901
+        }
+      ],
+      "attendanceRate": 98,
+      "performanceScore": "17.5 / 20",
+      "status": "Active"
+    },
+    {
+      "id": "GRP-02",
+      "groupCode": "P-02",
+      "name": "Primary STEM Drill 2",
+      "category": "Primary",
+      "academicLevel": "CM2 / Class 6",
+      "service": "Small Group Repetition",
+      "center": "Yaoundé Bastos Branch",
+      "room": "Room 102",
+      "capacity": 6,
+      "tutorId": 103,
+      "tutorName": "Mr. Pierre Tchinda",
+      "timetable": {
+        "days": [
+          "Wednesday",
+          "Friday"
+        ],
+        "timeSlot": "15:00 - 17:00"
+      },
+      "deliveryMode": "Physical",
+      "learners": [],
+      "attendanceRate": 95,
+      "performanceScore": "16.0 / 20",
+      "status": "Active"
+    },
+    {
+      "id": "GRP-03",
+      "groupCode": "S-01",
+      "name": "Secondary GCE O-Level / BEPC STEM",
+      "category": "Secondary",
+      "academicLevel": "Form 4 / 3ème",
+      "service": "Exam Prep Bootcamp",
+      "center": "Douala Akwa Main Branch",
+      "room": "Room 204",
+      "capacity": 8,
+      "tutorId": 101,
+      "tutorName": "Prof. Emmanuel Nsangou",
+      "timetable": {
+        "days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "timeSlot": "16:00 - 18:00"
+      },
+      "deliveryMode": "Physical",
+      "learners": [
+        {
+          "learnerCode": "LRN-2026-001",
+          "learnerName": "Marc Dupont",
+          "classLevel": "Form 4 / 3ème",
+          "parentName": "Jean Dupont",
+          "parentPhone": "+237 670 112 233",
+          "parentId": 901
+        }
+      ],
+      "attendanceRate": 96,
+      "performanceScore": "16.8 / 20",
+      "status": "Active"
+    },
+    {
+      "id": "GRP-04",
+      "groupCode": "S-02",
+      "name": "Secondary Literature & French 3ème",
+      "category": "Secondary",
+      "academicLevel": "Form 3 / 4ème",
+      "service": "Small Group Repetition",
+      "center": "Douala Akwa Main Branch",
+      "room": "Room 205",
+      "capacity": 8,
+      "tutorId": 102,
+      "tutorName": "Mme. Clarisse Mfoumou",
+      "timetable": {
+        "days": [
+          "Tuesday",
+          "Thursday"
+        ],
+        "timeSlot": "16:00 - 18:00"
+      },
+      "deliveryMode": "Physical",
+      "learners": [],
+      "attendanceRate": 92,
+      "performanceScore": "15.2 / 20",
+      "status": "Active"
+    },
+    {
+      "id": "GRP-05",
+      "groupCode": "U-01",
+      "name": "University & Polytech Entrance Group",
+      "category": "University",
+      "academicLevel": "Polytech / ENAM Prep",
+      "service": "Competitive Exam Drill",
+      "center": "Online Virtual Branch",
+      "room": "Virtual Room 1",
+      "capacity": 10,
+      "tutorId": 104,
+      "tutorName": "Dr. Martial Kengne",
+      "timetable": {
+        "days": [
+          "Saturday",
+          "Sunday"
+        ],
+        "timeSlot": "09:00 - 12:00"
+      },
+      "deliveryMode": "Online",
+      "learners": [],
+      "attendanceRate": 99,
+      "performanceScore": "18.1 / 20",
+      "status": "Active"
+    },
+    {
+      "id": "GRP-06",
+      "groupCode": "W-01",
+      "name": "Executive Bilingual Coaching W-01",
+      "category": "Workers",
+      "academicLevel": "Adult Professional",
+      "service": "Executive Coaching",
+      "center": "Online Virtual Branch",
+      "room": "Virtual Room 2",
+      "capacity": 5,
+      "tutorId": 105,
+      "tutorName": "Mr. David Smith",
+      "timetable": {
+        "days": [
+          "Tuesday",
+          "Thursday"
+        ],
+        "timeSlot": "18:30 - 20:30"
+      },
+      "deliveryMode": "Online",
+      "learners": [],
+      "attendanceRate": 94,
+      "performanceScore": "16.9 / 20",
+      "status": "Active"
+    },
+    {
+      "id": "GRP-07",
+      "groupCode": "Evening",
+      "name": "Evening General Repetition Batch",
+      "category": "Secondary",
+      "academicLevel": "General Secondary",
+      "service": "Evening Homework Club",
+      "center": "Douala Akwa Main Branch",
+      "room": "Room 201",
+      "capacity": 12,
+      "tutorId": 101,
+      "tutorName": "Prof. Emmanuel Nsangou",
+      "timetable": {
+        "days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "timeSlot": "18:00 - 20:00"
+      },
+      "deliveryMode": "Physical",
+      "learners": [],
+      "attendanceRate": 90,
+      "performanceScore": "15.0 / 20",
+      "status": "Active"
+    },
+    {
+      "id": "GRP-08",
+      "groupCode": "Weekend",
+      "name": "Weekend Intensive Exam Drill",
+      "category": "Secondary",
+      "academicLevel": "Terminal / Upper Sixth",
+      "service": "Weekend Prep",
+      "center": "Douala Akwa Main Branch",
+      "room": "Room 202",
+      "capacity": 15,
+      "tutorId": 104,
+      "tutorName": "Dr. Martial Kengne",
+      "timetable": {
+        "days": [
+          "Saturday",
+          "Sunday"
+        ],
+        "timeSlot": "13:00 - 16:00"
+      },
+      "deliveryMode": "Physical",
+      "learners": [],
+      "attendanceRate": 97,
+      "performanceScore": "17.2 / 20",
+      "status": "Active"
+    },
+    {
+      "id": "GRP-09",
+      "groupCode": "Holiday",
+      "name": "Holiday Refresher Workshop",
+      "category": "Secondary",
+      "academicLevel": "All Secondary Levels",
+      "service": "Holiday Bootcamp",
+      "center": "Yaoundé Bastos Branch",
+      "room": "Room 103",
+      "capacity": 20,
+      "tutorId": 103,
+      "tutorName": "Mr. Pierre Tchinda",
+      "timetable": {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "timeSlot": "09:00 - 12:00"
+      },
+      "deliveryMode": "Physical",
+      "learners": [],
+      "attendanceRate": 95,
+      "performanceScore": "16.5 / 20",
+      "status": "Active"
+    },
+    {
+      "id": "GRP-10",
+      "groupCode": "Online Morning",
+      "name": "Online Morning Session",
+      "category": "Primary",
+      "academicLevel": "Primary 4 - 6",
+      "service": "Online Small Group",
+      "center": "Online Virtual Branch",
+      "room": "Virtual Room 3",
+      "capacity": 8,
+      "tutorId": 102,
+      "tutorName": "Mme. Beatrice Mbarga",
+      "timetable": {
+        "days": [
+          "Monday",
+          "Wednesday"
+        ],
+        "timeSlot": "10:00 - 12:00"
+      },
+      "deliveryMode": "Online",
+      "learners": [],
+      "attendanceRate": 93,
+      "performanceScore": "15.9 / 20",
+      "status": "Active"
+    },
+    {
+      "id": "GRP-11",
+      "groupCode": "Online Night",
+      "name": "Online Night Intensive",
+      "category": "Secondary",
+      "academicLevel": "Form 5 / Terminale",
+      "service": "Online Night Tutoring",
+      "center": "Online Virtual Branch",
+      "room": "Virtual Room 4",
+      "capacity": 8,
+      "tutorId": 101,
+      "tutorName": "Prof. Emmanuel Nsangou",
+      "timetable": {
+        "days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "timeSlot": "20:00 - 22:00"
+      },
+      "deliveryMode": "Online",
+      "learners": [],
+      "attendanceRate": 96,
+      "performanceScore": "17.0 / 20",
+      "status": "Active"
+    }
+  ],
+  "contacts": [],
+  "announcements": [
+    {
+      "id": 1,
+      "titleEn": "Start of Term 1 Intensive Tutoring Programs",
+      "titleFr": "Début des Programmes d'Accompagnement Intensif Trimestre 1",
+      "contentEn": "Registration is now open for in-person home repetitions and digital small group sessions.",
+      "contentFr": "Les inscriptions sont ouvertes pour les répétitions à domicile et en ligne.",
+      "date": "2026-08-01",
+      "important": true
+    },
+    {
+      "id": 2,
+      "titleEn": "Tutor Qualification & Pedagogical Workshop",
+      "titleFr": "Atelier de Qualification et Pédagogie des Répétiteurs",
+      "contentEn": "All certified center tutors completed our STEM and language pedagogy training for 2026/2027.",
+      "contentFr": "Tous nos répétiteurs certifiés ont achevé la formation pédagogique 2026/2027.",
+      "date": "2026-07-28",
+      "important": false
+    }
+  ],
+  "news": [
+    {
+      "id": 1,
+      "titleEn": "5 Proven Methods to Improve High-School Math Retention",
+      "titleFr": "5 Méthodes Prouvées pour Améliorer la Rétention en Mathématiques",
+      "category": "Pedagogy",
+      "date": "2026-08-02",
+      "excerptEn": "Discover structured repetition techniques that help learners build confidence and problem-solving habits.",
+      "excerptFr": "Découvrez des techniques de répétition structurées qui aident les apprenants à développer leur confiance."
+    },
+    {
+      "id": 2,
+      "titleEn": "Digital Repetition Tools: Combining Offline Practice with Online Guidance",
+      "titleFr": "Outils de Répétition Numérique : Associer Pratique Physique et Guidage en Ligne",
+      "category": "Technology",
+      "date": "2026-07-20",
+      "excerptEn": "How ITECHS REPCEN blends personalized tutor attention with structured session logs.",
+      "excerptFr": "Comment ITECHS REPCEN associe l'attention personnalisée du répétiteur et les fiches de suivi."
+    }
+  ],
+  "sessions": [
+    {
+      "id": "SES-2026-001",
+      "date": "2026-08-08",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "learner": {
+        "id": 1,
+        "name": "Marc Dupont",
+        "code": "LRN-2026-001",
+        "classLevel": "Form 4 / 3ème"
+      },
+      "subject": "Mathematics",
+      "tutor": {
+        "id": 101,
+        "name": "Prof. Emmanuel Nsangou"
+      },
+      "mode": "Physical",
+      "location": "Rue des Palmiers, Bonapriso / Room 204",
+      "attendance": "Present",
+      "topic": "Quadratic Equations & Discriminant Delta Formulas",
+      "notes": "Marc solved 5 complex quadratic factorization exercises independently.",
+      "homework": "Worksheet #4 Problems 1 to 8 for Monday",
+      "documents": [
+        {
+          "id": "DOC-1",
+          "name": "Quadratic_Formula_Summary.pdf",
+          "url": "#",
+          "uploadedAt": "2026-08-08"
+        }
+      ],
+      "paymentStatus": "Paid",
+      "groupCode": "S-01",
+      "repetitionCode": "REP-2026-001"
+    },
+    {
+      "id": "SES-2026-002",
+      "date": "2026-08-08",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "learner": {
+        "id": 2,
+        "name": "Sophie Dupont",
+        "code": "LRN-2026-002",
+        "classLevel": "Form 1 / 6ème"
+      },
+      "subject": "French Language",
+      "tutor": {
+        "id": 102,
+        "name": "Mme. Beatrice Mbarga"
+      },
+      "mode": "Physical",
+      "location": "Room 101",
+      "attendance": "Present",
+      "topic": "Dictée dirigée et Accord du Participe Passé",
+      "notes": "Sophie scored 18/20 in dictation with excellent spelling accuracy.",
+      "homework": "Revise 10 irregular verbs in Passé Simple",
+      "documents": [],
+      "paymentStatus": "Paid",
+      "groupCode": "P-01"
+    },
+    {
+      "id": "SES-2026-003",
+      "date": "2026-08-09",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "learner": {
+        "id": 1,
+        "name": "Marc Dupont",
+        "code": "LRN-2026-001",
+        "classLevel": "Form 4 / 3ème"
+      },
+      "subject": "Physics-Chemistry",
+      "tutor": {
+        "id": 101,
+        "name": "Prof. Emmanuel Nsangou"
+      },
+      "mode": "Physical",
+      "location": "Room 204",
+      "attendance": "Present",
+      "topic": "Newton's Laws of Motion & Friction Vectors",
+      "notes": "Upcoming session on Sunday afternoon.",
+      "homework": "Physics Textbook Page 52 Exercises 1 to 5",
+      "documents": [],
+      "paymentStatus": "Paid",
+      "groupCode": "S-01",
+      "repetitionCode": "REP-2026-001"
+    },
+    {
+      "id": "SES-2026-004",
+      "date": "2026-08-05",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "learner": {
+        "id": 1,
+        "name": "Marc Dupont",
+        "code": "LRN-2026-001",
+        "classLevel": "Form 4 / 3ème"
+      },
+      "subject": "Mathematics",
+      "tutor": {
+        "id": 101,
+        "name": "Prof. Emmanuel Nsangou"
+      },
+      "mode": "Physical",
+      "location": "Room 204",
+      "attendance": "Present",
+      "topic": "Polynomial Expressions & Root Calculations",
+      "notes": "Completed session.",
+      "homework": "Review Chapter 1 summary",
+      "documents": [],
+      "paymentStatus": "Paid",
+      "groupCode": "S-01"
+    },
+    {
+      "id": "SES-2026-005",
+      "date": "2026-08-01",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "learner": {
+        "id": 3,
+        "name": "Alain Ndongo",
+        "code": "LRN-2026-003",
+        "classLevel": "Polytech Entrance"
+      },
+      "subject": "Advanced Calculus",
+      "tutor": {
+        "id": 104,
+        "name": "Dr. Martial Kengne"
+      },
+      "mode": "Online",
+      "location": "Virtual Room 1",
+      "attendance": "Cancelled",
+      "topic": "Triple Integrals & Polar Coordinates",
+      "notes": "Cancelled due to national holiday schedule adjustment.",
+      "homework": "None",
+      "documents": [],
+      "paymentStatus": "Pending",
+      "groupCode": "U-01"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "SCH-2026-001",
+      "title": "Secondary GCE O-Level STEM Drill",
+      "tutorId": 101,
+      "tutorName": "Prof. Emmanuel Nsangou",
+      "room": "Room 204",
+      "onlineLink": "https://meet.google.com/innotech-stem-s01",
+      "days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "frequency": "Weekly",
+      "recurrence": "Every week on Monday, Wednesday, Friday",
+      "duration": "2 Hours",
+      "startDate": "2026-08-01",
+      "endDate": "2026-11-30",
+      "groupCode": "S-01",
+      "capacityLimit": 8,
+      "assignedLearnerCodes": [
+        "LRN-2026-001"
+      ],
+      "assignedLearnerNames": [
+        "Marc Dupont"
+      ]
+    },
+    {
+      "id": "SCH-2026-002",
+      "title": "Primary Excellence Group 1 Drill",
+      "tutorId": 102,
+      "tutorName": "Mme. Beatrice Mbarga",
+      "room": "Room 101",
+      "onlineLink": "https://meet.google.com/innotech-p01",
+      "days": [
+        "Tuesday",
+        "Thursday"
+      ],
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "frequency": "Weekly",
+      "recurrence": "Every week on Tuesday, Thursday",
+      "duration": "2 Hours",
+      "startDate": "2026-08-01",
+      "endDate": "2026-11-30",
+      "groupCode": "P-01",
+      "capacityLimit": 6,
+      "assignedLearnerCodes": [
+        "LRN-2026-002"
+      ],
+      "assignedLearnerNames": [
+        "Sophie Dupont"
+      ]
+    },
+    {
+      "id": "SCH-2026-003",
+      "title": "Evening General Homework Club",
+      "tutorId": 101,
+      "tutorName": "Prof. Emmanuel Nsangou",
+      "room": "Room 201",
+      "days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "frequency": "Weekly",
+      "recurrence": "Every week on Mon, Wed, Fri",
+      "duration": "2 Hours",
+      "startDate": "2026-08-01",
+      "endDate": "2026-11-30",
+      "groupCode": "Evening",
+      "capacityLimit": 12,
+      "assignedLearnerCodes": [],
+      "assignedLearnerNames": []
+    }
+  ],
+  "assignments": [
+    {
+      "id": "ASG-2026-001",
+      "tutorId": 101,
+      "tutorName": "Prof. Emmanuel Nsangou",
+      "title": "Quadratic Equations & Discriminant Worksheet #4",
+      "groupCode": "S-01",
+      "subject": "Mathematics",
+      "dueDate": "2026-08-12",
+      "maxScore": 20,
+      "instructions": "Solve all 8 problems on quadratic factoring and show complete delta discriminant steps.",
+      "createdAt": "2026-08-08"
+    }
+  ],
+  "marks": [
+    {
+      "id": "MRK-2026-001",
+      "assignmentId": "ASG-2026-001",
+      "assignmentTitle": "Quadratic Equations & Discriminant Worksheet #4",
+      "learnerCode": "LRN-2026-001",
+      "learnerName": "Marc Dupont",
+      "score": 18,
+      "maxScore": 20,
+      "feedback": "Excellent work! Pay slight attention to sign changes when factoring negative roots.",
+      "date": "2026-08-08"
+    }
+  ],
+  "reports": [
+    {
+      "id": "RPT-2026-08-01",
+      "tutorId": 101,
+      "tutorName": "Prof. Emmanuel Nsangou",
+      "learnerCode": "LRN-2026-001",
+      "learnerName": "Marc Dupont",
+      "month": "August 2026",
+      "overallProgress": "Excellent",
+      "attendanceRate": "100%",
+      "strengths": "Strong analytical skills in quadratic algebra and physics mechanics.",
+      "areasForImprovement": "Needs more practice with multi-step word problems under exam time constraints.",
+      "pedagogicalPlan": "Introduce timed past GCE O-Level examination paper drills starting next week.",
+      "createdAt": "2026-08-08"
+    }
+  ],
+  "tutorMessages": [
+    {
+      "id": 1,
+      "tutorId": 101,
+      "tutorName": "Prof. Emmanuel Nsangou",
+      "recipient": "Jean Dupont (Parent)",
+      "time": "2026-08-08 10:15",
+      "text": "Hello Mr. Dupont, Marc is making steady progress in Physics vector diagrams. Please ensure he completes Worksheet #4."
+    }
+  ],
+  "chatThreads": [],
+  "chatMessages": [],
+  "externalChannels": [],
+  "notifications": [],
+  "cmsAnnouncements": [],
+  "faqs": [],
+  "publicPages": [],
+  "plans": [
+    {
+      "id": "PLAN-FREE",
+      "code": "FREE",
+      "name": "Free Starter",
+      "description": "Essential repetition tracking for small family setups and single learning centers.",
+      "price": 0,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "features": {
+        "chat": true,
+        "reports": true,
+        "financeFeatures": false,
+        "advertisements": true,
+        "offlineStorage": true,
+        "backup": false,
+        "advancedAnalytics": false
+      },
+      "limits": {
+        "maxCenters": 1,
+        "maxAdmins": 2,
+        "maxParents": 5,
+        "maxLearners": 5,
+        "maxRepetitions": 10,
+        "maxStorageMB": 50
+      },
+      "status": "Published",
+      "createdAt": "2026-08-01 00:00:00",
+      "updatedAt": "2026-08-01 00:00:00"
+    },
+    {
+      "id": "PLAN-PRO",
+      "code": "PRO",
+      "name": "Pro Center",
+      "description": "Ideal for growing repetition centers requiring financial management, auto backups, and ad-free experience.",
+      "price": 25000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "features": {
+        "chat": true,
+        "reports": true,
+        "financeFeatures": true,
+        "advertisements": false,
+        "offlineStorage": true,
+        "backup": true,
+        "advancedAnalytics": false
+      },
+      "limits": {
+        "maxCenters": 3,
+        "maxAdmins": 5,
+        "maxParents": 50,
+        "maxLearners": 50,
+        "maxRepetitions": 100,
+        "maxStorageMB": 2000
+      },
+      "status": "Published",
+      "isPopular": true,
+      "createdAt": "2026-08-01 00:00:00",
+      "updatedAt": "2026-08-01 00:00:00"
+    },
+    {
+      "id": "PLAN-PREMIUM",
+      "code": "PREMIUM",
+      "name": "Premium Multi-Branch",
+      "description": "Full administrative power for multi-branch learning institutes with advanced analytics and high capacity.",
+      "price": 65000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "features": {
+        "chat": true,
+        "reports": true,
+        "financeFeatures": true,
+        "advertisements": false,
+        "offlineStorage": true,
+        "backup": true,
+        "advancedAnalytics": true
+      },
+      "limits": {
+        "maxCenters": 10,
+        "maxAdmins": 20,
+        "maxParents": 250,
+        "maxLearners": 250,
+        "maxRepetitions": 500,
+        "maxStorageMB": 10000
+      },
+      "status": "Published",
+      "createdAt": "2026-08-01 00:00:00",
+      "updatedAt": "2026-08-01 00:00:00"
+    },
+    {
+      "id": "PLAN-UNLIMITED",
+      "code": "UNLIMITED",
+      "name": "Enterprise Unlimited",
+      "description": "Uncapped scale for national repetition networks, unlimited centers, learners, repetitions, and dedicated support.",
+      "price": 150000,
+      "currency": "XAF",
+      "billingCycle": "Yearly",
+      "features": {
+        "chat": true,
+        "reports": true,
+        "financeFeatures": true,
+        "advertisements": false,
+        "offlineStorage": true,
+        "backup": true,
+        "advancedAnalytics": true
+      },
+      "limits": {
+        "maxCenters": -1,
+        "maxAdmins": -1,
+        "maxParents": -1,
+        "maxLearners": -1,
+        "maxRepetitions": -1,
+        "maxStorageMB": -1
+      },
+      "status": "Published",
+      "createdAt": "2026-08-01 00:00:00",
+      "updatedAt": "2026-08-01 00:00:00"
+    },
+    {
+      "id": "PLAN-TESTPLAN_178626",
+      "code": "TESTPLAN_178626",
+      "name": "Test Starter Plan",
+      "description": "Test plan with strict 2 learner limit for enforcement testing.",
+      "price": 5000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "features": {
+        "chat": true,
+        "reports": false,
+        "financeFeatures": false,
+        "advertisements": true,
+        "offlineStorage": false,
+        "backup": false,
+        "advancedAnalytics": false
+      },
+      "limits": {
+        "maxCenters": 1,
+        "maxAdmins": 1,
+        "maxParents": 2,
+        "maxLearners": 2,
+        "maxRepetitions": 5,
+        "maxStorageMB": 100
+      },
+      "status": "Published",
+      "isPopular": false,
+      "createdAt": "2026-08-09 08:02:18",
+      "updatedAt": "2026-08-09 08:02:18"
+    },
+    {
+      "id": "PLAN-TESTPLAN_178626",
+      "code": "TESTPLAN_178626",
+      "name": "Test Starter Plan",
+      "description": "Test plan with strict 2 learner limit for enforcement testing.",
+      "price": 5000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "features": {
+        "chat": true,
+        "reports": false,
+        "financeFeatures": false,
+        "advertisements": true,
+        "offlineStorage": false,
+        "backup": false,
+        "advancedAnalytics": false
+      },
+      "limits": {
+        "maxCenters": 1,
+        "maxAdmins": 1,
+        "maxParents": 2,
+        "maxLearners": 2,
+        "maxRepetitions": 5,
+        "maxStorageMB": 100
+      },
+      "status": "Published",
+      "isPopular": false,
+      "createdAt": "2026-08-09 08:03:34",
+      "updatedAt": "2026-08-09 08:03:34"
+    },
+    {
+      "id": "PLAN-TESTPLAN_178626",
+      "code": "TESTPLAN_178626",
+      "name": "Test Starter Plan",
+      "description": "Test plan with strict 2 learner limit for enforcement testing.",
+      "price": 5000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "features": {
+        "chat": true,
+        "reports": false,
+        "financeFeatures": false,
+        "advertisements": true,
+        "offlineStorage": false,
+        "backup": false,
+        "advancedAnalytics": false
+      },
+      "limits": {
+        "maxCenters": 1,
+        "maxAdmins": 1,
+        "maxParents": 2,
+        "maxLearners": 2,
+        "maxRepetitions": 5,
+        "maxStorageMB": 100
+      },
+      "status": "Published",
+      "isPopular": false,
+      "createdAt": "2026-08-09 08:03:46",
+      "updatedAt": "2026-08-09 08:03:46"
+    },
+    {
+      "id": "PLAN-TESTPLAN_1786262634560",
+      "code": "TESTPLAN_1786262634560",
+      "name": "Test Starter Plan",
+      "description": "Test plan with strict 2 learner limit for enforcement testing.",
+      "price": 5000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "features": {
+        "chat": true,
+        "reports": false,
+        "financeFeatures": false,
+        "advertisements": true,
+        "offlineStorage": false,
+        "backup": false,
+        "advancedAnalytics": false
+      },
+      "limits": {
+        "maxCenters": 1,
+        "maxAdmins": 1,
+        "maxParents": 2,
+        "maxLearners": 2,
+        "maxRepetitions": 5,
+        "maxStorageMB": 100
+      },
+      "status": "Published",
+      "isPopular": false,
+      "createdAt": "2026-08-09 08:03:54",
+      "updatedAt": "2026-08-09 08:03:54"
+    },
+    {
+      "id": "PLAN-TESTPLAN_1786263210480",
+      "code": "TESTPLAN_1786263210480",
+      "name": "Test Starter Plan",
+      "description": "Test plan with strict 2 learner limit for enforcement testing.",
+      "price": 5000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "features": {
+        "chat": true,
+        "reports": false,
+        "financeFeatures": false,
+        "advertisements": true,
+        "offlineStorage": false,
+        "backup": false,
+        "advancedAnalytics": false
+      },
+      "limits": {
+        "maxCenters": 1,
+        "maxAdmins": 1,
+        "maxParents": 2,
+        "maxLearners": 2,
+        "maxRepetitions": 5,
+        "maxStorageMB": 100
+      },
+      "status": "Published",
+      "isPopular": false,
+      "createdAt": "2026-08-09 08:13:30",
+      "updatedAt": "2026-08-09 08:13:30"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "SUB-2026-011",
+      "centerId": "CTR-001",
+      "centerName": "INNOTECH REPETITION CENTER",
+      "planId": "PLAN-PRO",
+      "planCode": "PRO",
+      "planName": "Pro Center",
+      "price": 25000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "status": "Active",
+      "startDate": "2026-08-09",
+      "endDate": "2026-09-09",
+      "autoRenew": true,
+      "paymentMethod": "MTN Mobile Money",
+      "notes": "Restored Pro Plan subscription",
+      "createdAt": "2026-08-09 08:13:30",
+      "updatedAt": "2026-08-09 08:13:30"
+    },
+    {
+      "id": "SUB-2026-010",
+      "centerId": "CTR-001",
+      "centerName": "INNOTECH REPETITION CENTER",
+      "planId": "PLAN-TESTPLAN_1786263210480",
+      "planCode": "TESTPLAN_1786263210480",
+      "planName": "Test Starter Plan",
+      "price": 5000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "status": "Expired",
+      "startDate": "2026-09-09",
+      "endDate": "2026-10-09",
+      "autoRenew": true,
+      "paymentMethod": "MTN Mobile Money",
+      "notes": "Activated test plan for limit verification",
+      "createdAt": "2026-08-09 08:13:30",
+      "updatedAt": "2026-08-09 08:13:30"
+    },
+    {
+      "id": "SUB-2026-009",
+      "centerId": "CTR-001",
+      "centerName": "INNOTECH REPETITION CENTER",
+      "planId": "PLAN-PRO",
+      "planCode": "PRO",
+      "planName": "Pro Center",
+      "price": 25000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "status": "Expired",
+      "startDate": "2026-08-09",
+      "endDate": "2026-09-09",
+      "autoRenew": true,
+      "paymentMethod": "MTN Mobile Money",
+      "notes": "Restored Pro Plan subscription",
+      "createdAt": "2026-08-09 08:03:54",
+      "updatedAt": "2026-08-09 08:03:54"
+    },
+    {
+      "id": "SUB-2026-008",
+      "centerId": "CTR-001",
+      "centerName": "INNOTECH REPETITION CENTER",
+      "planId": "PLAN-TESTPLAN_1786262634560",
+      "planCode": "TESTPLAN_1786262634560",
+      "planName": "Test Starter Plan",
+      "price": 5000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "status": "Expired",
+      "startDate": "2026-09-09",
+      "endDate": "2026-10-09",
+      "autoRenew": true,
+      "paymentMethod": "MTN Mobile Money",
+      "notes": "Activated test plan for limit verification",
+      "createdAt": "2026-08-09 08:03:54",
+      "updatedAt": "2026-08-09 08:03:54"
+    },
+    {
+      "id": "SUB-2026-007",
+      "centerId": "CTR-001",
+      "centerName": "INNOTECH REPETITION CENTER",
+      "planId": "PLAN-PRO",
+      "planCode": "PRO",
+      "planName": "Pro Center",
+      "price": 25000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "status": "Expired",
+      "startDate": "2026-08-09",
+      "endDate": "2026-09-09",
+      "autoRenew": true,
+      "paymentMethod": "MTN Mobile Money",
+      "notes": "Restored Pro Plan subscription",
+      "createdAt": "2026-08-09 08:03:46",
+      "updatedAt": "2026-08-09 08:03:46"
+    },
+    {
+      "id": "SUB-2026-006",
+      "centerId": "CTR-001",
+      "centerName": "INNOTECH REPETITION CENTER",
+      "planId": "PLAN-TESTPLAN_178626",
+      "planCode": "TESTPLAN_178626",
+      "planName": "Test Starter Plan",
+      "price": 5000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "status": "Expired",
+      "startDate": "2026-09-09",
+      "endDate": "2026-10-09",
+      "autoRenew": true,
+      "paymentMethod": "MTN Mobile Money",
+      "notes": "Activated test plan for limit verification",
+      "createdAt": "2026-08-09 08:03:46",
+      "updatedAt": "2026-08-09 08:03:46"
+    },
+    {
+      "id": "SUB-2026-005",
+      "centerId": "CTR-001",
+      "centerName": "INNOTECH REPETITION CENTER",
+      "planId": "PLAN-PRO",
+      "planCode": "PRO",
+      "planName": "Pro Center",
+      "price": 25000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "status": "Expired",
+      "startDate": "2026-08-09",
+      "endDate": "2026-09-09",
+      "autoRenew": true,
+      "paymentMethod": "MTN Mobile Money",
+      "notes": "Restored Pro Plan subscription",
+      "createdAt": "2026-08-09 08:03:34",
+      "updatedAt": "2026-08-09 08:03:34"
+    },
+    {
+      "id": "SUB-2026-004",
+      "centerId": "CTR-001",
+      "centerName": "INNOTECH REPETITION CENTER",
+      "planId": "PLAN-TESTPLAN_178626",
+      "planCode": "TESTPLAN_178626",
+      "planName": "Test Starter Plan",
+      "price": 5000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "status": "Expired",
+      "startDate": "2026-09-09",
+      "endDate": "2026-10-09",
+      "autoRenew": true,
+      "paymentMethod": "MTN Mobile Money",
+      "notes": "Activated test plan for limit verification",
+      "createdAt": "2026-08-09 08:03:34",
+      "updatedAt": "2026-08-09 08:03:34"
+    },
+    {
+      "id": "SUB-2026-003",
+      "centerId": "CTR-001",
+      "centerName": "INNOTECH REPETITION CENTER",
+      "planId": "PLAN-PRO",
+      "planCode": "PRO",
+      "planName": "Pro Center",
+      "price": 25000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "status": "Expired",
+      "startDate": "2026-08-09",
+      "endDate": "2026-09-09",
+      "autoRenew": true,
+      "paymentMethod": "MTN Mobile Money",
+      "notes": "Restored Pro Plan subscription",
+      "createdAt": "2026-08-09 08:02:18",
+      "updatedAt": "2026-08-09 08:02:18"
+    },
+    {
+      "id": "SUB-2026-002",
+      "centerId": "CTR-001",
+      "centerName": "INNOTECH REPETITION CENTER",
+      "planId": "PLAN-TESTPLAN_178626",
+      "planCode": "TESTPLAN_178626",
+      "planName": "Test Starter Plan",
+      "price": 5000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "status": "Expired",
+      "startDate": "2026-09-09",
+      "endDate": "2026-10-09",
+      "autoRenew": true,
+      "paymentMethod": "MTN Mobile Money",
+      "notes": "Activated test plan for limit verification",
+      "createdAt": "2026-08-09 08:02:18",
+      "updatedAt": "2026-08-09 08:02:18"
+    },
+    {
+      "id": "SUB-2026-001",
+      "centerId": "CTR-001",
+      "centerName": "INNOTECH REPETITION CENTER (ITECHS REPCEN)",
+      "planId": "PLAN-PRO",
+      "planCode": "PRO",
+      "planName": "Pro Center",
+      "price": 25000,
+      "currency": "XAF",
+      "billingCycle": "Monthly",
+      "status": "Expired",
+      "startDate": "2026-08-01",
+      "endDate": "2026-09-01",
+      "autoRenew": true,
+      "paymentMethod": "MTN Mobile Money",
+      "notes": "Initial activation for Douala main center.",
+      "createdAt": "2026-08-01 00:00:00",
+      "updatedAt": "2026-08-01 00:00:00"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "AUD-1786263210502",
+      "action": "SUBSCRIPTION_UPDATED",
+      "performedBy": "SuperAdmin / Center Director",
+      "role": "admin",
+      "timestamp": "2026-08-09 08:13:30",
+      "details": "Subscribed center to plan \"Pro Center\" (25000 XAF/Monthly)."
+    },
+    {
+      "id": "AUD-1786263210495",
+      "action": "SUBSCRIPTION_UPDATED",
+      "performedBy": "SuperAdmin / Center Director",
+      "role": "admin",
+      "timestamp": "2026-08-09 08:13:30",
+      "details": "Subscribed center to plan \"Test Starter Plan\" (5000 XAF/Monthly)."
+    },
+    {
+      "id": "AUD-1786262634582",
+      "action": "SUBSCRIPTION_UPDATED",
+      "performedBy": "SuperAdmin / Center Director",
+      "role": "admin",
+      "timestamp": "2026-08-09 08:03:54",
+      "details": "Subscribed center to plan \"Pro Center\" (25000 XAF/Monthly)."
+    },
+    {
+      "id": "AUD-1786262634574",
+      "action": "SUBSCRIPTION_UPDATED",
+      "performedBy": "SuperAdmin / Center Director",
+      "role": "admin",
+      "timestamp": "2026-08-09 08:03:54",
+      "details": "Subscribed center to plan \"Test Starter Plan\" (5000 XAF/Monthly)."
+    },
+    {
+      "id": "AUD-1786262626573",
+      "action": "SUBSCRIPTION_UPDATED",
+      "performedBy": "SuperAdmin / Center Director",
+      "role": "admin",
+      "timestamp": "2026-08-09 08:03:46",
+      "details": "Subscribed center to plan \"Pro Center\" (25000 XAF/Monthly)."
+    },
+    {
+      "id": "AUD-1786262626567",
+      "action": "SUBSCRIPTION_UPDATED",
+      "performedBy": "SuperAdmin / Center Director",
+      "role": "admin",
+      "timestamp": "2026-08-09 08:03:46",
+      "details": "Subscribed center to plan \"Test Starter Plan\" (5000 XAF/Monthly)."
+    },
+    {
+      "id": "AUD-1786262614689",
+      "action": "SUBSCRIPTION_UPDATED",
+      "performedBy": "SuperAdmin / Center Director",
+      "role": "admin",
+      "timestamp": "2026-08-09 08:03:34",
+      "details": "Subscribed center to plan \"Pro Center\" (25000 XAF/Monthly)."
+    },
+    {
+      "id": "AUD-1786262614682",
+      "action": "SUBSCRIPTION_UPDATED",
+      "performedBy": "SuperAdmin / Center Director",
+      "role": "admin",
+      "timestamp": "2026-08-09 08:03:34",
+      "details": "Subscribed center to plan \"Test Starter Plan\" (5000 XAF/Monthly)."
+    },
+    {
+      "id": "AUD-1786262538512",
+      "action": "SUBSCRIPTION_UPDATED",
+      "performedBy": "SuperAdmin / Center Director",
+      "role": "admin",
+      "timestamp": "2026-08-09 08:02:18",
+      "details": "Subscribed center to plan \"Pro Center\" (25000 XAF/Monthly)."
+    },
+    {
+      "id": "AUD-1786262538504",
+      "action": "SUBSCRIPTION_UPDATED",
+      "performedBy": "SuperAdmin / Center Director",
+      "role": "admin",
+      "timestamp": "2026-08-09 08:02:18",
+      "details": "Subscribed center to plan \"Test Starter Plan\" (5000 XAF/Monthly)."
+    }
+  ],
+  "advertisements": [
+    {
+      "id": "AD-2026-001",
+      "title": "Intensive BACC & BEPC Prep Bootcamps 2026",
+      "category": "Exam Preparation",
+      "type": "Flyer",
+      "placement": "HeaderBanner",
+      "targetAudience": "Parents",
+      "status": "Active",
+      "flyerUrl": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80",
+      "aspectRatio": "16:9",
+      "headline": "Crack BACC C, D, A & BEPC with Top Tutors",
+      "subheadline": "Specialized weekend mock exams & revision masterclasses in Douala & Yaoundé",
+      "bodyText": "Enroll your child in INNOTECH Intensive Repetition Program. Over 94% pass rate recorded in 2025 examinations.",
+      "bulletPoints": [
+        "Includes past GCE/BACC question papers & answers",
+        "Small group sizes (max 12 learners per session)",
+        "Weekly progress report sent directly via SMS and Portal"
+      ],
+      "actionUrl": "/online-repetition",
+      "actionText": "Register Now",
+      "isExternalLink": false,
+      "buttonIcon": "Sparkles",
+      "themeColor": "#2563eb",
+      "bgGradient": "from-blue-600 to-indigo-800",
+      "badgeTag": "Popular Choice",
+      "startDate": "2026-08-01",
+      "endDate": "2026-10-30",
+      "priority": "Featured",
+      "language": "all",
+      "targetCities": [
+        "Douala",
+        "Yaoundé",
+        "Bafoussam"
+      ],
+      "impressionsCount": 1420,
+      "clicksCount": 215,
+      "createdBy": "Admin",
+      "createdAt": "2026-08-01 10:00:00",
+      "updatedAt": "2026-08-01 10:00:00"
+    },
+    {
+      "id": "AD-2026-002",
+      "title": "1-on-1 Home & Online Mathematics Mastery",
+      "category": "Academic Repetition",
+      "type": "Text",
+      "placement": "SidebarWidget",
+      "targetAudience": "All",
+      "status": "Active",
+      "headline": "Struggling with Math, Physics, or Chemistry?",
+      "subheadline": "Certified STEM tutors assigned to your location within 24 hours.",
+      "bodyText": "Get matched with seasoned STEM tutors tailored to your child academic curriculum (Subsystem Anglophone & Francophone).",
+      "bulletPoints": [
+        "Customized pace & flexible study hours",
+        "Recorded video lessons & interactive worksheets",
+        "Parent dashboard tracking & attendance proof"
+      ],
+      "actionUrl": "/request-repetition",
+      "actionText": "Request Tutor",
+      "isExternalLink": false,
+      "buttonIcon": "Arrow",
+      "themeColor": "#059669",
+      "bgGradient": "from-emerald-600 to-teal-800",
+      "badgeTag": "Guaranteed Results",
+      "startDate": "2026-08-05",
+      "endDate": "2026-12-31",
+      "priority": "High",
+      "language": "all",
+      "targetCities": [
+        "Douala",
+        "Yaoundé",
+        "Buea",
+        "Bamenda"
+      ],
+      "impressionsCount": 890,
+      "clicksCount": 112,
+      "createdBy": "SuperAdmin",
+      "createdAt": "2026-08-05 08:30:00",
+      "updatedAt": "2026-08-05 08:30:00"
+    },
+    {
+      "id": "AD-2026-003",
+      "title": "Python & Robotics Summer Coding Workshop",
+      "category": "Special Skills",
+      "type": "Link",
+      "placement": "InFeedCard",
+      "targetAudience": "Students",
+      "status": "Active",
+      "headline": "Empower Young Minds with Digital Skills",
+      "subheadline": "Hands-on Coding, Artificial Intelligence & Electronics for ages 8 to 18.",
+      "bodyText": "Build real apps, games, and web solutions in 4 weeks. No prior programming background required.",
+      "actionUrl": "https://innotech.cm/stem-camp",
+      "actionText": "View Syllabus",
+      "isExternalLink": true,
+      "buttonIcon": "ExternalLink",
+      "themeColor": "#7c3aed",
+      "bgGradient": "from-purple-600 to-pink-700",
+      "badgeTag": "STEM 2026",
+      "startDate": "2026-08-10",
+      "endDate": "2026-09-15",
+      "priority": "Medium",
+      "language": "en",
+      "targetCities": [
+        "Douala",
+        "Yaoundé"
+      ],
+      "impressionsCount": 630,
+      "clicksCount": 78,
+      "createdBy": "Partner STEM",
+      "createdAt": "2026-08-06 14:15:00",
+      "updatedAt": "2026-08-06 14:15:00"
+    }
+  ],
+  "placementConfigs": [
+    {
+      "id": "PLC-HEADER-01",
+      "placement": "HeaderBanner",
+      "name": "Main Page Top Hero Banner Updated",
+      "description": "Prominent full-width banner displayed directly below the main navigation header.",
+      "isEnabled": true,
+      "targetPages": [
+        "Home",
+        "News",
+        "Announcements",
+        "Services"
+      ],
+      "routePathPatterns": [
+        "/",
+        "/news*",
+        "/announcements*",
+        "/services*"
+      ],
+      "excludedRoutePatterns": [
+        "/checkout",
+        "/admin/*"
+      ],
+      "allowedUserRoles": [
+        "Guest",
+        "Student",
+        "Parent",
+        "Tutor"
+      ],
+      "allowedPlanTiers": [
+        "Free",
+        "Pro"
+      ],
+      "allowedLanguages": [
+        "all",
+        "en",
+        "fr"
+      ],
+      "allowedCities": [
+        "Douala",
+        "Yaoundé",
+        "Bamenda",
+        "Bafoussam",
+        "Garoua",
+        "Maroua"
+      ],
+      "allowedEngagementSegments": [
+        "NewVisitor",
+        "ActiveLearner",
+        "HighIntent"
+      ],
+      "maxAdsPerPage": 1,
+      "autoRotateIntervalSeconds": 12,
+      "frequencyCap": "EveryPage",
+      "priorityStrategy": "PriorityFirst",
+      "fallbackBehavior": "ShowDefaultPromo",
+      "customFallbackText": "Partner with INNOTECH Repetition Center today!",
+      "containerClassName": "mb-6 shadow-lg border border-blue-500/20 rounded-2xl overflow-hidden",
+      "maxHeightPx": 220,
+      "stickyOnScroll": false,
+      "dismissibleByUser": true,
+      "updatedAt": "2026-08-09 08:19:34"
+    },
+    {
+      "id": "PLC-SIDEBAR-01",
+      "placement": "SidebarWidget",
+      "name": "Right Column Sidebar Promo Box",
+      "description": "Compact card displayed in the right column sidebar across content feeds.",
+      "isEnabled": true,
+      "targetPages": [
+        "News",
+        "Announcements",
+        "FAQs",
+        "Services",
+        "IRC",
+        "PublicPage"
+      ],
+      "routePathPatterns": [
+        "/news/*",
+        "/announcements/*",
+        "/faqs/*",
+        "/services/*"
+      ],
+      "excludedRoutePatterns": [
+        "/checkout"
+      ],
+      "allowedUserRoles": [
+        "Guest",
+        "Student",
+        "Parent",
+        "Tutor",
+        "CenterAdmin"
+      ],
+      "allowedPlanTiers": [
+        "Free",
+        "Pro"
+      ],
+      "allowedLanguages": [
+        "all",
+        "en",
+        "fr"
+      ],
+      "allowedCities": [
+        "Douala",
+        "Yaoundé",
+        "Bamenda",
+        "Bafoussam"
+      ],
+      "allowedEngagementSegments": [
+        "NewVisitor",
+        "ActiveLearner",
+        "Inactive",
+        "HighIntent"
+      ],
+      "maxAdsPerPage": 2,
+      "autoRotateIntervalSeconds": 10,
+      "frequencyCap": "EveryPage",
+      "priorityStrategy": "HighestCTR",
+      "fallbackBehavior": "ShowDefaultPromo",
+      "customFallbackText": "Need personalized tutoring? Contact INNOTECH advisors.",
+      "containerClassName": "p-4 rounded-2xl border border-slate-700/60 bg-slate-900/80",
+      "maxHeightPx": 400,
+      "stickyOnScroll": true,
+      "dismissibleByUser": false,
+      "updatedAt": "2026-08-08 12:00:00"
+    },
+    {
+      "id": "PLC-FEED-01",
+      "placement": "InFeedCard",
+      "name": "In-Feed Native Content Cards",
+      "description": "Blended promotional card inserted directly into news feed and course grids.",
+      "isEnabled": true,
+      "targetPages": [
+        "News",
+        "Announcements",
+        "Services",
+        "PublicPage"
+      ],
+      "routePathPatterns": [
+        "/news*",
+        "/services*"
+      ],
+      "excludedRoutePatterns": [],
+      "allowedUserRoles": [
+        "Guest",
+        "Student",
+        "Parent",
+        "Tutor"
+      ],
+      "allowedPlanTiers": [
+        "Free",
+        "Pro"
+      ],
+      "allowedLanguages": [
+        "all",
+        "en",
+        "fr"
+      ],
+      "allowedCities": [
+        "Douala",
+        "Yaoundé",
+        "Bamenda"
+      ],
+      "allowedEngagementSegments": [
+        "NewVisitor",
+        "ActiveLearner"
+      ],
+      "maxAdsPerPage": 2,
+      "autoRotateIntervalSeconds": 0,
+      "frequencyCap": "EveryPage",
+      "priorityStrategy": "Random",
+      "fallbackBehavior": "CollapseSlot",
+      "containerClassName": "my-4 rounded-2xl overflow-hidden border border-amber-500/30",
+      "maxHeightPx": 280,
+      "stickyOnScroll": false,
+      "dismissibleByUser": true,
+      "updatedAt": "2026-08-08 12:00:00"
+    },
+    {
+      "id": "PLC-MODAL-01",
+      "placement": "ModalPopup",
+      "name": "High-Impact Session Entry Modal",
+      "description": "Full overlay modal displayed once per session for major announcements & special offers.",
+      "isEnabled": true,
+      "targetPages": [
+        "Home",
+        "News",
+        "Services"
+      ],
+      "routePathPatterns": [
+        "/"
+      ],
+      "excludedRoutePatterns": [
+        "/admin/*",
+        "/plans/*"
+      ],
+      "allowedUserRoles": [
+        "Guest",
+        "Student",
+        "Parent"
+      ],
+      "allowedPlanTiers": [
+        "Free"
+      ],
+      "allowedLanguages": [
+        "all",
+        "en",
+        "fr"
+      ],
+      "allowedCities": [
+        "Douala",
+        "Yaoundé"
+      ],
+      "allowedEngagementSegments": [
+        "NewVisitor",
+        "HighIntent"
+      ],
+      "maxAdsPerPage": 1,
+      "autoRotateIntervalSeconds": 0,
+      "frequencyCap": "OncePerSession",
+      "priorityStrategy": "PriorityFirst",
+      "fallbackBehavior": "CollapseSlot",
+      "containerClassName": "max-w-lg rounded-3xl p-6 shadow-2xl border border-purple-500/40 bg-slate-900",
+      "maxHeightPx": 520,
+      "stickyOnScroll": false,
+      "dismissibleByUser": true,
+      "updatedAt": "2026-08-08 12:00:00"
+    },
+    {
+      "id": "PLC-TOPBAR-01",
+      "placement": "TopBarStrip",
+      "name": "Sticky Header Announcement Strip",
+      "description": "Slim urgency bar rendered at the ultra top of the website canvas.",
+      "isEnabled": true,
+      "targetPages": [
+        "Home",
+        "News",
+        "Announcements",
+        "Services",
+        "Plans",
+        "PublicPage"
+      ],
+      "routePathPatterns": [
+        "*"
+      ],
+      "excludedRoutePatterns": [],
+      "allowedUserRoles": [
+        "Guest",
+        "Student",
+        "Parent",
+        "Tutor",
+        "CenterAdmin"
+      ],
+      "allowedPlanTiers": [
+        "Free",
+        "Pro",
+        "Premium"
+      ],
+      "allowedLanguages": [
+        "all",
+        "en",
+        "fr"
+      ],
+      "allowedCities": [
+        "Douala",
+        "Yaoundé",
+        "Bamenda",
+        "Bafoussam",
+        "Garoua",
+        "Maroua"
+      ],
+      "allowedEngagementSegments": [
+        "NewVisitor",
+        "ActiveLearner",
+        "HighIntent"
+      ],
+      "maxAdsPerPage": 1,
+      "autoRotateIntervalSeconds": 6,
+      "frequencyCap": "EveryPage",
+      "priorityStrategy": "PriorityFirst",
+      "fallbackBehavior": "CollapseSlot",
+      "containerClassName": "bg-gradient-to-r from-amber-600 via-orange-600 to-red-600 text-white font-medium py-1.5 px-4 text-xs shadow-md",
+      "maxHeightPx": 48,
+      "stickyOnScroll": true,
+      "dismissibleByUser": true,
+      "updatedAt": "2026-08-08 12:00:00"
+    },
+    {
+      "id": "PLC-FOOTER-01",
+      "placement": "FooterBanner",
+      "name": "Bottom Footer Sponsorship Strip",
+      "description": "Horizontal sponsorship strip resting right above the footer credits.",
+      "isEnabled": true,
+      "targetPages": [
+        "Home",
+        "News",
+        "Announcements",
+        "FAQs",
+        "Services",
+        "PublicPage"
+      ],
+      "routePathPatterns": [
+        "*"
+      ],
+      "excludedRoutePatterns": [],
+      "allowedUserRoles": [
+        "Guest",
+        "Student",
+        "Parent",
+        "Tutor",
+        "CenterAdmin"
+      ],
+      "allowedPlanTiers": [
+        "Free",
+        "Pro"
+      ],
+      "allowedLanguages": [
+        "all",
+        "en",
+        "fr"
+      ],
+      "allowedCities": [
+        "Douala",
+        "Yaoundé",
+        "Bamenda"
+      ],
+      "allowedEngagementSegments": [
+        "NewVisitor",
+        "ActiveLearner",
+        "Inactive"
+      ],
+      "maxAdsPerPage": 1,
+      "autoRotateIntervalSeconds": 12,
+      "frequencyCap": "EveryPage",
+      "priorityStrategy": "RoundRobin",
+      "fallbackBehavior": "ShowDefaultPromo",
+      "customFallbackText": "Sponsor INNOTECH educational initiatives across Cameroon.",
+      "containerClassName": "mt-12 p-4 bg-slate-900/90 border-t border-slate-800 rounded-xl",
+      "maxHeightPx": 160,
+      "stickyOnScroll": false,
+      "dismissibleByUser": false,
+      "updatedAt": "2026-08-08 12:00:00"
+    }
+  ]
+}

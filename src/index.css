@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+.font-heading {
+  font-family: 'Poppins', sans-serif;
+}
+
+.font-body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom Brand Colors Utility Classes */
+.bg-brand-blue { background-color: #123B6D; }
+.text-brand-blue { color: #123B6D; }
+.border-brand-blue { border-color: #123B6D; }
+
+.bg-brand-green { background-color: #18A558; }
+.text-brand-green { color: #18A558; }
+.border-brand-green { border-color: #18A558; }
+
+.bg-brand-gold { background-color: #F5B700; }
+.text-brand-gold { color: #F5B700; }
+.border-brand-gold { border-color: #F5B700; }
+
+.bg-brand-dark { background-color: #111827; }
+.text-brand-dark { color: #111827; }
+
+.bg-brand-light { background-color: #F8FAFC; }
+.text-brand-slate { color: #64748B; }
+
